@@ -1,0 +1,18 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="tigo_sports_cr" group-title="Deportes",Tigo Sports Costa Rica (YouTube - Oficial)
+https://www.youtube.com/channel/UCQ2Nj3zHw3ajTMgO7T4ABLw/live
+
+#EXTINF:-1 tvg-id="futv_cr" group-title="Deportes",FUTV (YouTube / Sitio Oficial)
+https://www.youtube.com/@futvcr/live
+
+#EXTINF:-1 tvg-id="trivision_36" group-title="Locales",Trivisión / Canal 36 (Sitio oficial - En Vivo)
+https://trivisioncr.com/tv-en-vivo/
+
+#EXTINF:-1 tvg-id="trivision_youtube" group-title="Locales",Trivisión Canal 36 (YouTube - Oficial)
+https://www.youtube.com/@trivisioncr/live
+
+#EXTINF:-1 tvg-id="gente_opa38" group-title="Locales",Gente OPA / OPA 38 (Página oficial - En Vivo)
+https://genteopa.com/envivo/
+
+#EXTINF:-1 tvg-id="genteopa_youtube" group-title="Locales",Gente OPA (YouTube - Oficial)
+https://www.youtube.com/channel/UCMqr53mmP4RocvsIrM411tQ/live
